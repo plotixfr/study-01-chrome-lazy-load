@@ -1,0 +1,70 @@
+{
+  "study": "Unlockd Research · Study 01 — Chromium effective connection type (3G vs 4G) vs image bytes before scroll",
+  "generated_utc": "2026-12-16T22:44:55Z",
+  "valid_domains": 100,
+  "pct_more_bytes_on_3g": 26.0,
+  "pct_more_requests_on_3g": 33.0,
+  "median_delta_bytes_all": 7.0,
+  "median_delta_bytes_when_higher": 23178.0,
+  "median_below_fold_lazy_4g": 0.0,
+  "median_below_fold_lazy_3g": 0.0,
+  "p_value": 0.108373,
+  "detail": {
+    "definition_more_on_3g": "median 3G image bytes - median 4G image bytes > 1000 bytes",
+    "tolerance_bytes": 1000.0,
+    "pct_more_bytes_on_4g": 14.0,
+    "pct_within_tolerance": 60.0,
+    "pct_more_bytes_on_3g_strict": 54.0,
+    "pct_more_bytes_on_4g_strict": 45.0,
+    "pct_consistently_more_bytes_on_3g": 21.0,
+    "pct_consistently_more_bytes_on_4g": 5.0,
+    "pct_more_requests_on_4g": 17.0,
+    "pct_more_below_fold_lazy_on_3g": 21.0,
+    "pct_more_below_fold_lazy_on_4g": 2.0,
+    "median_delta_bytes_all_ci95_bootstrap": [
+      -8.0,
+      226.0
+    ],
+    "mean_delta_bytes_all": 1951.0,
+    "sum_delta_bytes_all_domains": 195059.0,
+    "median_delta_pct_when_higher": 4.4,
+    "median_img_bytes_4g": 374280.0,
+    "median_img_bytes_3g": 394136.0,
+    "median_img_requests_4g": 15.0,
+    "median_img_requests_3g": 15.0,
+    "wilcoxon_signed_rank": {
+      "on": "per-domain median image bytes, 3G vs 4G (zero differences dropped)",
+      "statistic": 2015.0,
+      "p_value_two_sided": 0.1083729970619812,
+      "p_value_one_sided_3g_greater": 0.0541864985309906,
+      "n_nonzero_differences": 99,
+      "p_value_below_fold_lazy_loaded_two_sided": 0.00010243674850886014
+    },
+    "mechanism_max_loaded_lazy_distance_below_fold_px": {
+      "note": "per run: farthest loaded <img loading=lazy> whose top edge is below the 844 px fold",
+      "p50_4g": 1305.0,
+      "p90_4g": 10615.0,
+      "max_4g": 20264.0,
+      "p50_3g": 2181.0,
+      "p90_3g": 5689.0,
+      "max_3g": 14517.0
+    },
+    "domains_with_inner_height_not_844": 7,
+    "valid_pairs_per_domain": {
+      "3": 100
+    },
+    "min_pairs_required": 2,
+    "kb_definition": "1 KB = 1,000 bytes",
+    "byte_source": "CDP Network.loadingFinished.encodedDataLength for Network.responseReceived type Image (main renderer target; cross-site iframes not included)",
+    "counts": {
+      "runs_total": 600,
+      "runs_ok": 600,
+      "runs_by_status": {
+        "ok": 600
+      },
+      "domains_attempted": 100,
+      "valid_pairs": 300,
+      "domains_with_min_pairs": 100
+    }
+  }
+}

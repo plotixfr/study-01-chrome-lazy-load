@@ -1,0 +1,358 @@
+Preflight: both launch configs on a local calibration page …
+  4G: effectiveType='4g' (doc start '4g'), rtt=200 ms, downlink=1.7 Mbps -> lazy images loaded down to 1200 px below the fold (13 images)
+  3G: effectiveType='3g' (doc start '3g'), rtt=450 ms, downlink=0.4 Mbps -> lazy images loaded down to 2400 px below the fold (25 images)
+
+100 sites x 3 trials = 300 pairs; 10 already in raw_runs.csv, 290 to run (~164 min)
+
+[  1/290] t1 closetcooking          3G→4G  4G: ok        ect=4g/4g img= 1,485 KB req= 21 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,485 KB req= 27 lazy↓loaded=  0
+[  2/290] t1 bakewithzoha           3G→4G  4G: ok        ect=4g/4g img=    83 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   144 KB req= 13 lazy↓loaded=  0
+[  3/290] t1 makeitdairyfree        4G→3G  4G: ok        ect=4g/4g img= 3,965 KB req= 40 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 3,964 KB req= 38 lazy↓loaded=  0
+[  4/290] t1 bbcgoodfood            4G→3G  4G: ok        ect=4g/4g img=   817 KB req= 19 lazy↓loaded=  7  3G: ok        ect=3g/3g img=   817 KB req= 17 lazy↓loaded= 10
+[  5/290] t1 ricardocuisine         3G→4G  4G: ok        ect=4g/4g img=   179 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   179 KB req= 27 lazy↓loaded=  0
+[  6/290] t1 deliciouslyella        3G→4G  4G: ok        ect=4g/4g img= 2,500 KB req= 19 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 3,220 KB req= 19 lazy↓loaded=  0
+[  7/290] t1 marieclaire            4G→3G  4G: ok        ect=4g/4g img=   241 KB req=  3 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   241 KB req=  3 lazy↓loaded=  1
+[  8/290] t1 timesofindia           3G→4G  4G: ok        ect=4g/4g img= 1,511 KB req= 40 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   941 KB req= 40 lazy↓loaded=  0
+[  9/290] t1 everyday-delicious     4G→3G  4G: ok        ect=4g/4g img= 1,429 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,423 KB req= 11 lazy↓loaded=  0
+[ 10/290] t1 simplyrecipes          3G→4G  4G: ok        ect=4g/4g img=    89 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    89 KB req=  6 lazy↓loaded=  0
+[ 11/290] t1 leukerecepten          3G→4G  4G: ok        ect=4g/4g img=   879 KB req= 19 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   928 KB req= 20 lazy↓loaded=  3
+[ 12/290] t1 itsnotaboutnutrition   4G→3G  4G: ok        ect=4g/4g img=   952 KB req= 27 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   902 KB req=  5 lazy↓loaded=  0
+[ 13/290] t1 meganvskitchen         4G→3G  4G: ok        ect=4g/4g img=   865 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   867 KB req= 14 lazy↓loaded=  0
+[ 14/290] t1 bbc                    4G→3G  4G: ok        ect=4g/4g img=   104 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   104 KB req=  7 lazy↓loaded=  0
+[ 15/290] t1 chefjeanpierre         3G→4G  4G: ok        ect=4g/4g img=   808 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   808 KB req= 28 lazy↓loaded=  0
+[ 16/290] t1 biancazapatka          3G→4G  4G: ok        ect=4g/4g img= 4,136 KB req= 47 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 4,101 KB req= 55 lazy↓loaded=  0
+[ 17/290] t1 naturallyella          3G→4G  4G: ok        ect=4g/4g img= 8,133 KB req= 20 lazy↓loaded=  2  3G: ok        ect=3g/3g img= 8,134 KB req= 22 lazy↓loaded=  2
+[ 18/290] t1 thewoksoflife          3G→4G  4G: ok        ect=4g/4g img=   113 KB req= 16 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   228 KB req= 11 lazy↓loaded=  0
+[ 19/290] t1 foodfidelity           4G→3G  4G: ok        ect=4g/4g img=   375 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   265 KB req=  8 lazy↓loaded=  0
+[ 20/290] t1 eggs                   3G→4G  4G: ok        ect=4g/4g img=   425 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   426 KB req= 28 lazy↓loaded=  0
+[ 21/290] t1 yemek                  3G→4G  4G: ok        ect=4g/4g img=   269 KB req= 19 lazy↓loaded=  4  3G: ok        ect=3g/3g img=   272 KB req= 20 lazy↓loaded=  5
+[ 22/290] t1 izzycooking            4G→3G  4G: ok        ect=4g/4g img=   177 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   179 KB req= 10 lazy↓loaded=  0
+[ 23/290] t1 dish                   4G→3G  4G: ok        ect=4g/4g img=   950 KB req=  5 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   950 KB req=  5 lazy↓loaded=  0
+[ 24/290] t1 mybakingaddiction      3G→4G  4G: ok        ect=4g/4g img=   317 KB req= 14 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   414 KB req= 13 lazy↓loaded=  0
+[ 25/290] t1 pingodoce              3G→4G  4G: ok        ect=4g/4g img=   159 KB req= 51 lazy↓loaded= 23  3G: ok        ect=3g/3g img=   160 KB req= 52 lazy↓loaded= 24
+[ 26/290] t1 thehappyfoodie         4G→3G  4G: ok        ect=4g/4g img=   164 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   163 KB req= 20 lazy↓loaded=  0
+[ 27/290] t1 southernliving         3G→4G  4G: ok        ect=4g/4g img=   106 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   106 KB req=  8 lazy↓loaded=  0
+[ 28/290] t1 norecipes              4G→3G  4G: ok        ect=4g/4g img=   144 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   146 KB req= 13 lazy↓loaded=  0
+[ 29/290] t1 moulinex               3G→4G  4G: ok        ect=4g/4g img=   207 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   210 KB req= 10 lazy↓loaded=  0
+[ 30/290] t1 velocidadcuchara       4G→3G  4G: ok        ect=4g/4g img=10,511 KB req= 60 lazy↓loaded=  0  3G: ok        ect=3g/3g img=10,789 KB req= 60 lazy↓loaded=  0
+[ 31/290] t1 onceuponachef          4G→3G  4G: ok        ect=4g/4g img=   250 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   117 KB req= 13 lazy↓loaded=  0
+[ 32/290] t1 bake-eat-repeat        4G→3G  4G: ok        ect=4g/4g img=   599 KB req= 14 lazy↓loaded=  2  3G: ok        ect=3g/3g img=   678 KB req= 12 lazy↓loaded=  3
+[ 33/290] t1 recipeforperfection    3G→4G  4G: ok        ect=4g/4g img=   362 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   342 KB req=  9 lazy↓loaded=  0
+[ 34/290] t1 vegansociety           3G→4G  4G: ok        ect=4g/4g img=   689 KB req= 25 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   772 KB req= 25 lazy↓loaded=  0
+[ 35/290] t1 bakedbree              3G→4G  4G: ok        ect=4g/4g img=   273 KB req= 14 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   490 KB req=  9 lazy↓loaded=  0
+[ 36/290] t1 theicecreamconfectiona 4G→3G  4G: ok        ect=4g/4g img= 4,845 KB req= 12 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 4,845 KB req= 12 lazy↓loaded=  0
+[ 37/290] t1 ig                     4G→3G  4G: ok        ect=4g/4g img=    37 KB req=  3 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    38 KB req=  3 lazy↓loaded=  0
+[ 38/290] t1 garlicandzest          3G→4G  4G: ok        ect=4g/4g img=   106 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   138 KB req=  8 lazy↓loaded=  0
+[ 39/290] t1 sandwichtribunal       3G→4G  4G: ok        ect=4g/4g img= 4,949 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   469 KB req=  9 lazy↓loaded=  0
+[ 40/290] t1 barefeetinthekitchen   3G→4G  4G: ok        ect=4g/4g img=    95 KB req=  3 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   100 KB req= 13 lazy↓loaded=  0
+[ 41/290] t1 lacucinaitaliana       3G→4G  4G: ok        ect=4g/4g img=   426 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   426 KB req=  7 lazy↓loaded=  1
+[ 42/290] t1 afarmgirlsdabbles      4G→3G  4G: ok        ect=4g/4g img=   304 KB req= 26 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   299 KB req= 19 lazy↓loaded=  0
+[ 43/290] t1 rutgerbakt             3G→4G  4G: ok        ect=4g/4g img=   590 KB req= 10 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   678 KB req= 20 lazy↓loaded= 10
+[ 44/290] t1 persnicketyplates      3G→4G  4G: ok        ect=4g/4g img=   406 KB req= 25 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   406 KB req= 26 lazy↓loaded=  0
+[ 45/290] t1 irishcentral           3G→4G  4G: ok        ect=4g/4g img=   254 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   275 KB req=  6 lazy↓loaded=  0
+[ 46/290] t1 hilahcooking           4G→3G  4G: ok        ect=4g/4g img=   936 KB req= 23 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   912 KB req= 22 lazy↓loaded=  2
+[ 47/290] t1 linasmatkasse          4G→3G  4G: ok        ect=4g/4g img=    99 KB req=  2 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    98 KB req=  2 lazy↓loaded=  0
+[ 48/290] t1 veganricha             3G→4G  4G: ok        ect=4g/4g img=   791 KB req= 16 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   790 KB req= 21 lazy↓loaded=  0
+[ 49/290] t1 expressen              3G→4G  4G: ok        ect=4g/4g img=   250 KB req= 18 lazy↓loaded=  9  3G: ok        ect=3g/3g img=   250 KB req= 18 lazy↓loaded=  9
+[ 50/290] t1 littlespicejar         3G→4G  4G: ok        ect=4g/4g img=   196 KB req= 16 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   196 KB req= 15 lazy↓loaded=  0
+[ 51/290] t1 fantabulosity          4G→3G  4G: ok        ect=4g/4g img=   208 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   208 KB req=  5 lazy↓loaded=  0
+[ 52/290] t1 thinlicious            4G→3G  4G: ok        ect=4g/4g img= 2,529 KB req= 24 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 2,758 KB req= 24 lazy↓loaded=  1
+[ 53/290] t1 bonappetit             4G→3G  4G: ok        ect=4g/4g img= 1,621 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,620 KB req= 10 lazy↓loaded=  0
+[ 54/290] t1 abril                  3G→4G  4G: ok        ect=4g/4g img=   163 KB req= 44 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   163 KB req= 44 lazy↓loaded=  0
+[ 55/290] t1 receptyprevas          3G→4G  4G: ok        ect=4g/4g img=   341 KB req= 22 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   341 KB req= 22 lazy↓loaded=  0
+[ 56/290] t1 hellofresh             4G→3G  4G: ok        ect=4g/4g img=   419 KB req=  5 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   470 KB req=  7 lazy↓loaded=  3
+[ 57/290] t1 erinscozykitchen       3G→4G  4G: ok        ect=4g/4g img=   447 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   450 KB req= 12 lazy↓loaded=  0
+[ 58/290] t1 latelierderoxane       3G→4G  4G: ok        ect=4g/4g img=   510 KB req= 10 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   510 KB req= 10 lazy↓loaded=  1
+[ 59/290] t1 number-2-pencil        4G→3G  4G: ok        ect=4g/4g img= 1,772 KB req= 16 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 2,152 KB req= 19 lazy↓loaded=  2
+[ 60/290] t1 meljoulwan             3G→4G  4G: ok        ect=4g/4g img=   869 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   870 KB req= 29 lazy↓loaded=  1
+[ 61/290] t1 30seconds              3G→4G  4G: ok        ect=4g/4g img=   186 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   188 KB req= 12 lazy↓loaded=  0
+[ 62/290] t1 cookpad                4G→3G  4G: ok        ect=4g/4g img=    95 KB req= 11 lazy↓loaded=  8  3G: ok        ect=3g/3g img=   229 KB req= 22 lazy↓loaded= 19
+[ 63/290] t1 foodrepublic           4G→3G  4G: ok        ect=4g/4g img=   139 KB req=  9 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   137 KB req=  5 lazy↓loaded=  1
+[ 64/290] t1 fancifuleats           4G→3G  4G: ok        ect=4g/4g img=   203 KB req=  2 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   104 KB req=  2 lazy↓loaded=  0
+[ 65/290] t1 betterfoodguru         3G→4G  4G: ok        ect=4g/4g img=     8 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   196 KB req= 14 lazy↓loaded=  0
+[ 66/290] t1 myvegetarianroots      3G→4G  4G: ok        ect=4g/4g img=   650 KB req= 12 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   650 KB req= 13 lazy↓loaded=  0
+[ 67/290] t1 wedishitup             3G→4G  4G: ok        ect=4g/4g img=   109 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   109 KB req=  8 lazy↓loaded=  0
+[ 68/290] t1 nutritionbynathalie    4G→3G  4G: ok        ect=4g/4g img=   781 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,005 KB req= 13 lazy↓loaded=  0
+[ 69/290] t1 womensweeklyfood       4G→3G  4G: ok        ect=4g/4g img=   377 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   377 KB req= 20 lazy↓loaded=  0
+[ 70/290] t1 samsungfood            4G→3G  4G: ok        ect=4g/4g img=   267 KB req= 28 lazy↓loaded=  9  3G: ok        ect=3g/3g img=   267 KB req= 28 lazy↓loaded=  9
+[ 71/290] t1 panelinha              4G→3G  4G: ok        ect=4g/4g img=   251 KB req=  9 lazy↓loaded=  6  3G: ok        ect=3g/3g img=   251 KB req=  9 lazy↓loaded=  6
+[ 72/290] t1 peelwithzeal           4G→3G  4G: ok        ect=4g/4g img= 2,218 KB req= 24 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,911 KB req= 23 lazy↓loaded=  0
+[ 73/290] t1 festligare             4G→3G  4G: ok        ect=4g/4g img=   238 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   239 KB req=  9 lazy↓loaded=  0
+[ 74/290] t1 mealprepmanual         4G→3G  4G: ok        ect=4g/4g img=   808 KB req= 16 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   804 KB req= 10 lazy↓loaded=  0
+[ 75/290] t1 indianhealthyrecipes   3G→4G  4G: ok        ect=4g/4g img=   262 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   263 KB req= 45 lazy↓loaded=  0
+[ 76/290] t1 thermomix-santander    4G→3G  4G: ok        ect=4g/4g img=   383 KB req=  5 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   383 KB req=  5 lazy↓loaded=  1
+[ 77/290] t1 farmtojar              3G→4G  4G: ok        ect=4g/4g img=   105 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   257 KB req=  9 lazy↓loaded=  0
+[ 78/290] t1 receitasnestle         4G→3G  4G: ok        ect=4g/4g img=   487 KB req= 57 lazy↓loaded= 12  3G: ok        ect=3g/3g img=   506 KB req= 55 lazy↓loaded= 17
+[ 79/290] t1 greatbritishchefs      3G→4G  4G: ok        ect=4g/4g img=   960 KB req= 21 lazy↓loaded=  2  3G: ok        ect=3g/3g img=   627 KB req= 19 lazy↓loaded=  4
+[ 80/290] t1 natashaskitchen        3G→4G  4G: ok        ect=4g/4g img=   634 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   727 KB req= 19 lazy↓loaded=  1
+[ 81/290] t1 kuchnia-domowa         3G→4G  4G: ok        ect=4g/4g img=   213 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   281 KB req= 27 lazy↓loaded=  0
+[ 82/290] t1 bongeats               4G→3G  4G: ok        ect=4g/4g img=   178 KB req= 27 lazy↓loaded=  6  3G: ok        ect=3g/3g img=   200 KB req= 37 lazy↓loaded= 10
+[ 83/290] t1 billyparisi            4G→3G  4G: ok        ect=4g/4g img=    94 KB req= 16 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    95 KB req= 16 lazy↓loaded=  0
+[ 84/290] t1 kingarthurbaking       4G→3G  4G: ok        ect=4g/4g img= 2,063 KB req= 18 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 2,020 KB req= 22 lazy↓loaded=  5
+[ 85/290] t1 flavorsbylinbie        3G→4G  4G: ok        ect=4g/4g img=   891 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   892 KB req= 26 lazy↓loaded=  0
+[ 86/290] t1 donnahay               4G→3G  4G: ok        ect=4g/4g img=   511 KB req= 21 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   511 KB req= 21 lazy↓loaded=  0
+[ 87/290] t1 altonbrown             3G→4G  4G: ok        ect=4g/4g img=   124 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   124 KB req=  9 lazy↓loaded=  0
+[ 88/290] t1 valdemarsro            4G→3G  4G: ok        ect=4g/4g img= 9,393 KB req= 69 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 9,261 KB req= 69 lazy↓loaded=  7
+[ 89/290] t1 plowingthroughlife     3G→4G  4G: ok        ect=4g/4g img=   146 KB req= 23 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   159 KB req= 25 lazy↓loaded=  0
+[ 90/290] t1 emmikochteinfach       4G→3G  4G: ok        ect=4g/4g img= 3,164 KB req= 93 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 3,164 KB req= 93 lazy↓loaded=  0
+[ 91/290] t1 joyfullymad            4G→3G  4G: ok        ect=4g/4g img=   618 KB req= 16 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   616 KB req= 16 lazy↓loaded=  0
+[ 92/290] t1 cuisineaz              4G→3G  4G: ok        ect=4g/4g img=    69 KB req= 13 lazy↓loaded=  7  3G: ok        ect=3g/3g img=    69 KB req= 13 lazy↓loaded=  7
+[ 93/290] t1 veroniquecloutier      4G→3G  4G: ok        ect=4g/4g img= 3,343 KB req= 31 lazy↓loaded=  1  3G: ok        ect=3g/3g img= 3,343 KB req= 32 lazy↓loaded=  1
+[ 94/290] t1 thekitchenmagpie       4G→3G  4G: ok        ect=4g/4g img=   134 KB req= 19 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    85 KB req= 21 lazy↓loaded=  0
+[ 95/290] t1 franzoesischkochen     4G→3G  4G: ok        ect=4g/4g img=   329 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   528 KB req=  9 lazy↓loaded=  2
+[ 96/290] t2 closetcooking          4G→3G  4G: ok        ect=4g/4g img= 1,485 KB req= 21 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,488 KB req= 39 lazy↓loaded=  0
+[ 97/290] t2 bakewithzoha           3G→4G  4G: ok        ect=4g/4g img=    83 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    85 KB req= 13 lazy↓loaded=  0
+[ 98/290] t2 makeitdairyfree        3G→4G  4G: ok        ect=4g/4g img= 3,964 KB req= 39 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 3,966 KB req= 41 lazy↓loaded=  0
+[ 99/290] t2 bbcgoodfood            4G→3G  4G: ok        ect=4g/4g img=   817 KB req= 17 lazy↓loaded=  7  3G: ok        ect=3g/3g img=   817 KB req= 17 lazy↓loaded= 10
+[100/290] t2 ricardocuisine         4G→3G  4G: ok        ect=4g/4g img=   179 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   179 KB req= 27 lazy↓loaded=  0
+[101/290] t2 deliciouslyella        4G→3G  4G: ok        ect=4g/4g img= 3,219 KB req= 19 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 2,505 KB req= 19 lazy↓loaded=  0
+[102/290] t2 marieclaire            3G→4G  4G: ok        ect=4g/4g img=   241 KB req=  3 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   241 KB req=  3 lazy↓loaded=  1
+[103/290] t2 timesofindia           3G→4G  4G: ok        ect=4g/4g img= 1,331 KB req= 40 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   958 KB req= 40 lazy↓loaded=  0
+[104/290] t2 everyday-delicious     4G→3G  4G: ok        ect=4g/4g img= 1,429 KB req= 12 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,429 KB req= 10 lazy↓loaded=  0
+[105/290] t2 simplyrecipes          3G→4G  4G: ok        ect=4g/4g img=    89 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    89 KB req=  6 lazy↓loaded=  0
+[106/290] t2 leukerecepten          4G→3G  4G: ok        ect=4g/4g img=   879 KB req= 19 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   914 KB req= 21 lazy↓loaded=  3
+[107/290] t2 itsnotaboutnutrition   4G→3G  4G: ok        ect=4g/4g img=   962 KB req= 24 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   903 KB req=  6 lazy↓loaded=  0
+[108/290] t2 meganvskitchen         3G→4G  4G: ok        ect=4g/4g img=   865 KB req= 12 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   865 KB req=  9 lazy↓loaded=  0
+[109/290] t2 bbc                    3G→4G  4G: ok        ect=4g/4g img=   104 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   104 KB req=  7 lazy↓loaded=  0
+[110/290] t2 chefjeanpierre         3G→4G  4G: ok        ect=4g/4g img=   807 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   808 KB req= 28 lazy↓loaded=  0
+[111/290] t2 biancazapatka          4G→3G  4G: ok        ect=4g/4g img= 3,813 KB req= 50 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 3,950 KB req= 48 lazy↓loaded=  0
+[112/290] t2 naturallyella          4G→3G  4G: ok        ect=4g/4g img= 8,133 KB req= 20 lazy↓loaded=  2  3G: ok        ect=3g/3g img= 8,156 KB req= 25 lazy↓loaded=  2
+[113/290] t2 thewoksoflife          3G→4G  4G: ok        ect=4g/4g img=   109 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   109 KB req=  9 lazy↓loaded=  0
+[114/290] t2 foodfidelity           4G→3G  4G: ok        ect=4g/4g img=   248 KB req=  4 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   265 KB req=  8 lazy↓loaded=  0
+[115/290] t2 eggs                   3G→4G  4G: ok        ect=4g/4g img=   426 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   426 KB req= 28 lazy↓loaded=  0
+[116/290] t2 yemek                  4G→3G  4G: ok        ect=4g/4g img=   269 KB req= 19 lazy↓loaded=  4  3G: ok        ect=3g/3g img=   272 KB req= 20 lazy↓loaded=  5
+[117/290] t2 izzycooking            4G→3G  4G: ok        ect=4g/4g img=   177 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   176 KB req=  4 lazy↓loaded=  0
+[118/290] t2 dish                   3G→4G  4G: ok        ect=4g/4g img=   951 KB req=  5 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   950 KB req=  5 lazy↓loaded=  0
+[119/290] t2 mybakingaddiction      3G→4G  4G: ok        ect=4g/4g img=   323 KB req= 14 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   323 KB req= 13 lazy↓loaded=  0
+[120/290] t2 pingodoce              4G→3G  4G: ok        ect=4g/4g img=   159 KB req= 51 lazy↓loaded= 23  3G: ok        ect=3g/3g img=   160 KB req= 52 lazy↓loaded= 24
+[121/290] t2 thehappyfoodie         4G→3G  4G: ok        ect=4g/4g img=   164 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   162 KB req= 20 lazy↓loaded=  0
+[122/290] t2 southernliving         4G→3G  4G: ok        ect=4g/4g img=   106 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   106 KB req=  8 lazy↓loaded=  0
+[123/290] t2 norecipes              4G→3G  4G: ok        ect=4g/4g img=   144 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   144 KB req=  9 lazy↓loaded=  0
+[124/290] t2 moulinex               3G→4G  4G: ok        ect=4g/4g img=   207 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   207 KB req= 10 lazy↓loaded=  0
+[125/290] t2 velocidadcuchara       3G→4G  4G: ok        ect=4g/4g img=11,278 KB req= 60 lazy↓loaded=  0  3G: ok        ect=3g/3g img=11,278 KB req= 60 lazy↓loaded=  0
+[126/290] t2 onceuponachef          4G→3G  4G: ok        ect=4g/4g img=   119 KB req= 17 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   115 KB req= 11 lazy↓loaded=  0
+[127/290] t2 bake-eat-repeat        3G→4G  4G: ok        ect=4g/4g img=   600 KB req= 15 lazy↓loaded=  2  3G: ok        ect=3g/3g img=   697 KB req= 16 lazy↓loaded=  3
+[128/290] t2 recipeforperfection    4G→3G  4G: ok        ect=4g/4g img=   368 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   326 KB req=  8 lazy↓loaded=  0
+[129/290] t2 vegansociety           4G→3G  4G: ok        ect=4g/4g img=   690 KB req= 25 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   690 KB req= 25 lazy↓loaded=  0
+[130/290] t2 bakedbree              3G→4G  4G: ok        ect=4g/4g img=   272 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   274 KB req= 15 lazy↓loaded=  0
+[131/290] t2 theicecreamconfectiona 3G→4G  4G: ok        ect=4g/4g img= 4,845 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 4,847 KB req= 11 lazy↓loaded=  0
+[132/290] t2 ig                     4G→3G  4G: ok        ect=4g/4g img=    37 KB req=  3 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    38 KB req=  3 lazy↓loaded=  0
+[133/290] t2 garlicandzest          4G→3G  4G: ok        ect=4g/4g img=   107 KB req= 23 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   104 KB req=  4 lazy↓loaded=  0
+[134/290] t2 sandwichtribunal       3G→4G  4G: ok        ect=4g/4g img=   476 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,028 KB req=  9 lazy↓loaded=  0
+[135/290] t2 barefeetinthekitchen   3G→4G  4G: ok        ect=4g/4g img=    95 KB req=  3 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    96 KB req=  5 lazy↓loaded=  0
+[136/290] t2 lacucinaitaliana       4G→3G  4G: ok        ect=4g/4g img=   426 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   426 KB req=  7 lazy↓loaded=  1
+[137/290] t2 afarmgirlsdabbles      4G→3G  4G: ok        ect=4g/4g img=   299 KB req= 19 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   299 KB req= 18 lazy↓loaded=  0
+[138/290] t2 rutgerbakt             4G→3G  4G: ok        ect=4g/4g img=   596 KB req= 11 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   671 KB req= 19 lazy↓loaded= 10
+[139/290] t2 persnicketyplates      3G→4G  4G: ok        ect=4g/4g img=   406 KB req= 25 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   408 KB req= 30 lazy↓loaded=  0
+[140/290] t2 irishcentral           3G→4G  4G: ok        ect=4g/4g img=   254 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   254 KB req=  6 lazy↓loaded=  0
+[141/290] t2 hilahcooking           4G→3G  4G: ok        ect=4g/4g img=   932 KB req= 23 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   916 KB req= 23 lazy↓loaded=  2
+[142/290] t2 linasmatkasse          3G→4G  4G: ok        ect=4g/4g img=    99 KB req=  2 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    99 KB req=  2 lazy↓loaded=  0
+[143/290] t2 veganricha             3G→4G  4G: ok        ect=4g/4g img=   791 KB req= 22 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   836 KB req= 20 lazy↓loaded=  0
+[144/290] t2 expressen              3G→4G  4G: ok        ect=4g/4g img=   250 KB req= 18 lazy↓loaded=  9  3G: ok        ect=3g/3g img=   250 KB req= 18 lazy↓loaded=  9
+[145/290] t2 littlespicejar         3G→4G  4G: ok        ect=4g/4g img=   193 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   196 KB req= 16 lazy↓loaded=  0
+[146/290] t2 fantabulosity          3G→4G  4G: ok        ect=4g/4g img=   327 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   207 KB req=  5 lazy↓loaded=  0
+[147/290] t2 thinlicious            4G→3G  4G: ok        ect=4g/4g img= 2,489 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 2,764 KB req= 24 lazy↓loaded=  1
+[148/290] t2 bonappetit             4G→3G  4G: ok        ect=4g/4g img= 1,703 KB req= 12 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,621 KB req= 10 lazy↓loaded=  0
+[149/290] t2 abril                  3G→4G  4G: ok        ect=4g/4g img=   163 KB req= 44 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   163 KB req= 44 lazy↓loaded=  0
+[150/290] t2 receptyprevas          3G→4G  4G: ok        ect=4g/4g img= 1,038 KB req= 35 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,038 KB req= 35 lazy↓loaded=  0
+[151/290] t2 hellofresh             3G→4G  4G: ok        ect=4g/4g img=   419 KB req=  5 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   470 KB req=  7 lazy↓loaded=  3
+[152/290] t2 erinscozykitchen       3G→4G  4G: ok        ect=4g/4g img=   691 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   447 KB req=  8 lazy↓loaded=  0
+[153/290] t2 latelierderoxane       3G→4G  4G: ok        ect=4g/4g img=   510 KB req= 11 lazy↓loaded=  2  3G: ok        ect=3g/3g img=   510 KB req= 10 lazy↓loaded=  1
+[154/290] t2 number-2-pencil        4G→3G  4G: ok        ect=4g/4g img= 1,775 KB req= 31 lazy↓loaded=  1  3G: ok        ect=3g/3g img= 1,998 KB req= 18 lazy↓loaded=  2
+[155/290] t2 meljoulwan             4G→3G  4G: ok        ect=4g/4g img=   869 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   870 KB req= 29 lazy↓loaded=  1
+[156/290] t2 30seconds              3G→4G  4G: ok        ect=4g/4g img=   191 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   189 KB req= 14 lazy↓loaded=  0
+[157/290] t2 cookpad                3G→4G  4G: ok        ect=4g/4g img=    96 KB req= 12 lazy↓loaded=  8  3G: ok        ect=3g/3g img=   229 KB req= 22 lazy↓loaded= 19
+[158/290] t2 foodrepublic           3G→4G  4G: ok        ect=4g/4g img=   140 KB req= 10 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   141 KB req= 12 lazy↓loaded=  1
+[159/290] t2 fancifuleats           3G→4G  4G: ok        ect=4g/4g img=   104 KB req=  2 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   104 KB req=  2 lazy↓loaded=  0
+[160/290] t2 betterfoodguru         3G→4G  4G: ok        ect=4g/4g img=    13 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img=     9 KB req=  7 lazy↓loaded=  0
+[161/290] t2 myvegetarianroots      3G→4G  4G: ok        ect=4g/4g img=   651 KB req= 13 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   650 KB req= 13 lazy↓loaded=  1
+[162/290] t2 wedishitup             3G→4G  4G: ok        ect=4g/4g img=   109 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   109 KB req= 10 lazy↓loaded=  0
+[163/290] t2 nutritionbynathalie    3G→4G  4G: ok        ect=4g/4g img= 1,005 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,005 KB req= 13 lazy↓loaded=  0
+[164/290] t2 womensweeklyfood       4G→3G  4G: ok        ect=4g/4g img=   377 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   377 KB req= 20 lazy↓loaded=  0
+[165/290] t2 samsungfood            3G→4G  4G: ok        ect=4g/4g img=   266 KB req= 28 lazy↓loaded=  9  3G: ok        ect=3g/3g img=   267 KB req= 28 lazy↓loaded=  9
+[166/290] t2 panelinha              3G→4G  4G: ok        ect=4g/4g img=   251 KB req=  9 lazy↓loaded=  6  3G: ok        ect=3g/3g img=   251 KB req=  9 lazy↓loaded=  6
+[167/290] t2 peelwithzeal           3G→4G  4G: ok        ect=4g/4g img= 1,913 KB req= 24 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,912 KB req= 24 lazy↓loaded=  0
+[168/290] t2 festligare             3G→4G  4G: ok        ect=4g/4g img=   237 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   237 KB req=  9 lazy↓loaded=  0
+[169/290] t2 mealprepmanual         4G→3G  4G: ok        ect=4g/4g img=   805 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   808 KB req= 16 lazy↓loaded=  0
+[170/290] t2 indianhealthyrecipes   4G→3G  4G: ok        ect=4g/4g img=   263 KB req= 16 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   263 KB req=  7 lazy↓loaded=  0
+[171/290] t2 thermomix-santander    4G→3G  4G: ok        ect=4g/4g img=   383 KB req=  5 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   382 KB req=  5 lazy↓loaded=  1
+[172/290] t2 farmtojar              3G→4G  4G: ok        ect=4g/4g img=   111 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   111 KB req= 10 lazy↓loaded=  0
+[173/290] t2 receitasnestle         3G→4G  4G: ok        ect=4g/4g img=   482 KB req= 54 lazy↓loaded= 12  3G: ok        ect=3g/3g img=   511 KB req= 58 lazy↓loaded= 16
+[174/290] t2 greatbritishchefs      4G→3G  4G: ok        ect=4g/4g img=   562 KB req= 15 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   635 KB req= 20 lazy↓loaded=  8
+[175/290] t2 natashaskitchen        4G→3G  4G: ok        ect=4g/4g img=   639 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   724 KB req= 14 lazy↓loaded=  1
+[176/290] t2 kuchnia-domowa         4G→3G  4G: ok        ect=4g/4g img=   213 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   281 KB req= 27 lazy↓loaded=  0
+[177/290] t2 bongeats               3G→4G  4G: ok        ect=4g/4g img=   178 KB req= 27 lazy↓loaded=  6  3G: ok        ect=3g/3g img=   200 KB req= 37 lazy↓loaded= 10
+[178/290] t2 billyparisi            3G→4G  4G: ok        ect=4g/4g img=    93 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    95 KB req= 14 lazy↓loaded=  0
+[179/290] t2 kingarthurbaking       4G→3G  4G: ok        ect=4g/4g img= 2,063 KB req= 18 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 2,160 KB req= 23 lazy↓loaded=  5
+[180/290] t2 flavorsbylinbie        4G→3G  4G: ok        ect=4g/4g img=   893 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   893 KB req= 27 lazy↓loaded=  0
+[181/290] t2 donnahay               4G→3G  4G: ok        ect=4g/4g img=   511 KB req= 21 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   510 KB req= 21 lazy↓loaded=  0
+[182/290] t2 altonbrown             4G→3G  4G: ok        ect=4g/4g img=   124 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   124 KB req=  9 lazy↓loaded=  0
+[183/290] t2 valdemarsro            4G→3G  4G: ok        ect=4g/4g img= 9,345 KB req= 69 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 9,233 KB req= 69 lazy↓loaded=  7
+[184/290] t2 plowingthroughlife     3G→4G  4G: ok        ect=4g/4g img=   145 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   143 KB req= 22 lazy↓loaded=  0
+[185/290] t2 emmikochteinfach       4G→3G  4G: ok        ect=4g/4g img= 3,164 KB req= 93 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 3,164 KB req= 93 lazy↓loaded=  0
+[186/290] t2 joyfullymad            4G→3G  4G: ok        ect=4g/4g img=   618 KB req= 17 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   615 KB req= 13 lazy↓loaded=  0
+[187/290] t2 cuisineaz              4G→3G  4G: ok        ect=4g/4g img=    69 KB req= 13 lazy↓loaded=  7  3G: ok        ect=3g/3g img=    69 KB req= 13 lazy↓loaded=  7
+[188/290] t2 veroniquecloutier      4G→3G  4G: ok        ect=4g/4g img= 3,343 KB req= 32 lazy↓loaded=  1  3G: ok        ect=3g/3g img= 3,343 KB req= 32 lazy↓loaded=  1
+[189/290] t2 thekitchenmagpie       3G→4G  4G: ok        ect=4g/4g img=    88 KB req= 19 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    87 KB req= 21 lazy↓loaded=  0
+[190/290] t2 franzoesischkochen     4G→3G  4G: ok        ect=4g/4g img=   329 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   528 KB req=  9 lazy↓loaded=  2
+[191/290] t3 finedininglovers       4G→3G  4G: ok        ect=4g/4g img=   221 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   674 KB req= 38 lazy↓loaded= 13
+[192/290] t3 pauladeen              3G→4G  4G: ok        ect=4g/4g img= 1,236 KB req= 41 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,236 KB req= 36 lazy↓loaded=  0
+[193/290] t3 thishealthytable       3G→4G  4G: ok        ect=4g/4g img=   347 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   364 KB req= 12 lazy↓loaded=  0
+[194/290] t3 breadtopia             4G→3G  4G: ok        ect=4g/4g img=   367 KB req= 13 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   554 KB req= 15 lazy↓loaded=  3
+[195/290] t3 biggerbolderbaking     3G→4G  4G: ok        ect=4g/4g img=   372 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   373 KB req= 23 lazy↓loaded=  0
+[196/290] t3 closetcooking          3G→4G  4G: ok        ect=4g/4g img= 1,485 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,484 KB req= 19 lazy↓loaded=  0
+[197/290] t3 bakewithzoha           3G→4G  4G: ok        ect=4g/4g img=    84 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    83 KB req= 13 lazy↓loaded=  0
+[198/290] t3 makeitdairyfree        3G→4G  4G: ok        ect=4g/4g img= 3,964 KB req= 40 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 3,966 KB req= 42 lazy↓loaded=  0
+[199/290] t3 bbcgoodfood            3G→4G  4G: ok        ect=4g/4g img=   817 KB req= 17 lazy↓loaded=  7  3G: ok        ect=3g/3g img=   817 KB req= 17 lazy↓loaded= 10
+[200/290] t3 ricardocuisine         3G→4G  4G: ok        ect=4g/4g img=   179 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   499 KB req= 31 lazy↓loaded=  4
+[201/290] t3 deliciouslyella        3G→4G  4G: ok        ect=4g/4g img= 2,471 KB req= 19 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 2,500 KB req= 19 lazy↓loaded=  0
+[202/290] t3 marieclaire            3G→4G  4G: ok        ect=4g/4g img=   241 KB req=  3 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   241 KB req=  3 lazy↓loaded=  1
+[203/290] t3 timesofindia           3G→4G  4G: ok        ect=4g/4g img=   970 KB req= 40 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   832 KB req= 40 lazy↓loaded=  0
+[204/290] t3 everyday-delicious     4G→3G  4G: ok        ect=4g/4g img= 1,429 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,429 KB req= 11 lazy↓loaded=  0
+[205/290] t3 simplyrecipes          4G→3G  4G: ok        ect=4g/4g img=    89 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    89 KB req=  6 lazy↓loaded=  0
+[206/290] t3 leukerecepten          3G→4G  4G: ok        ect=4g/4g img=   878 KB req= 18 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   913 KB req= 20 lazy↓loaded=  3
+[207/290] t3 itsnotaboutnutrition   4G→3G  4G: ok        ect=4g/4g img= 1,047 KB req= 16 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   909 KB req= 10 lazy↓loaded=  0
+[208/290] t3 meganvskitchen         3G→4G  4G: ok        ect=4g/4g img=   864 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   863 KB req=  5 lazy↓loaded=  0
+[209/290] t3 bbc                    3G→4G  4G: ok        ect=4g/4g img=   104 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   104 KB req=  7 lazy↓loaded=  0
+[210/290] t3 chefjeanpierre         4G→3G  4G: ok        ect=4g/4g img=   808 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   808 KB req= 28 lazy↓loaded=  0
+[211/290] t3 biancazapatka          3G→4G  4G: ok        ect=4g/4g img= 4,213 KB req= 47 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 4,199 KB req= 53 lazy↓loaded=  0
+[212/290] t3 naturallyella          3G→4G  4G: ok        ect=4g/4g img= 8,133 KB req= 21 lazy↓loaded=  2  3G: ok        ect=3g/3g img= 8,134 KB req= 25 lazy↓loaded=  2
+[213/290] t3 thewoksoflife          3G→4G  4G: ok        ect=4g/4g img=   109 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   108 KB req=  9 lazy↓loaded=  0
+[214/290] t3 foodfidelity           4G→3G  4G: ok        ect=4g/4g img=   353 KB req=  5 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   271 KB req=  8 lazy↓loaded=  0
+[215/290] t3 eggs                   3G→4G  4G: ok        ect=4g/4g img=   426 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   426 KB req= 28 lazy↓loaded=  0
+[216/290] t3 yemek                  4G→3G  4G: ok        ect=4g/4g img=   269 KB req= 19 lazy↓loaded=  4  3G: ok        ect=3g/3g img=   272 KB req= 20 lazy↓loaded=  5
+[217/290] t3 izzycooking            3G→4G  4G: ok        ect=4g/4g img=   179 KB req= 15 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   177 KB req=  7 lazy↓loaded=  0
+[218/290] t3 dish                   4G→3G  4G: ok        ect=4g/4g img=   950 KB req=  5 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   950 KB req=  5 lazy↓loaded=  0
+[219/290] t3 mybakingaddiction      3G→4G  4G: ok        ect=4g/4g img=   323 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   298 KB req= 12 lazy↓loaded=  0
+[220/290] t3 pingodoce              4G→3G  4G: ok        ect=4g/4g img=   159 KB req= 51 lazy↓loaded= 23  3G: ok        ect=3g/3g img=   166 KB req= 52 lazy↓loaded= 24
+[221/290] t3 thehappyfoodie         3G→4G  4G: ok        ect=4g/4g img=   164 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   164 KB req= 20 lazy↓loaded=  0
+[222/290] t3 southernliving         4G→3G  4G: ok        ect=4g/4g img=   106 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   106 KB req=  8 lazy↓loaded=  0
+[223/290] t3 norecipes              3G→4G  4G: ok        ect=4g/4g img=   144 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   145 KB req= 10 lazy↓loaded=  0
+[224/290] t3 moulinex               3G→4G  4G: ok        ect=4g/4g img=   207 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   207 KB req= 10 lazy↓loaded=  0
+[225/290] t3 velocidadcuchara       4G→3G  4G: ok        ect=4g/4g img=10,989 KB req= 60 lazy↓loaded=  0  3G: ok        ect=3g/3g img=10,989 KB req= 60 lazy↓loaded=  0
+[226/290] t3 onceuponachef          3G→4G  4G: ok        ect=4g/4g img=   115 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   257 KB req= 19 lazy↓loaded=  0
+[227/290] t3 bake-eat-repeat        3G→4G  4G: ok        ect=4g/4g img=   600 KB req= 15 lazy↓loaded=  2  3G: ok        ect=3g/3g img=   694 KB req= 15 lazy↓loaded=  3
+[228/290] t3 recipeforperfection    4G→3G  4G: ok        ect=4g/4g img=   346 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   347 KB req=  9 lazy↓loaded=  0
+[229/290] t3 vegansociety           4G→3G  4G: ok        ect=4g/4g img=   690 KB req= 25 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   689 KB req= 25 lazy↓loaded=  0
+[230/290] t3 bakedbree              3G→4G  4G: ok        ect=4g/4g img=   273 KB req= 15 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   270 KB req=  9 lazy↓loaded=  0
+[231/290] t3 theicecreamconfectiona 4G→3G  4G: ok        ect=4g/4g img= 4,842 KB req= 11 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 4,845 KB req= 11 lazy↓loaded=  0
+[232/290] t3 ig                     3G→4G  4G: ok        ect=4g/4g img=    37 KB req=  3 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    38 KB req=  3 lazy↓loaded=  0
+[233/290] t3 garlicandzest          3G→4G  4G: ok        ect=4g/4g img=   108 KB req= 18 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   108 KB req= 11 lazy↓loaded=  0
+[234/290] t3 sandwichtribunal       4G→3G  4G: ok        ect=4g/4g img= 1,261 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,022 KB req=  9 lazy↓loaded=  0
+[235/290] t3 barefeetinthekitchen   4G→3G  4G: ok        ect=4g/4g img=   100 KB req= 14 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    98 KB req= 10 lazy↓loaded=  0
+[236/290] t3 lacucinaitaliana       4G→3G  4G: ok        ect=4g/4g img=   426 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   426 KB req=  7 lazy↓loaded=  1
+[237/290] t3 afarmgirlsdabbles      3G→4G  4G: ok        ect=4g/4g img=   298 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   298 KB req= 18 lazy↓loaded=  0
+[238/290] t3 rutgerbakt             3G→4G  4G: ok        ect=4g/4g img=   596 KB req= 10 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   671 KB req= 18 lazy↓loaded= 10
+[239/290] t3 persnicketyplates      4G→3G  4G: ok        ect=4g/4g img=   406 KB req= 26 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   406 KB req= 26 lazy↓loaded=  0
+[240/290] t3 irishcentral           3G→4G  4G: ok        ect=4g/4g img=   254 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   254 KB req=  6 lazy↓loaded=  0
+[241/290] t3 hilahcooking           4G→3G  4G: ok        ect=4g/4g img=   937 KB req= 23 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   296 KB req= 19 lazy↓loaded=  2
+[242/290] t3 linasmatkasse          3G→4G  4G: ok        ect=4g/4g img=    98 KB req=  2 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    98 KB req=  2 lazy↓loaded=  0
+[243/290] t3 veganricha             3G→4G  4G: ok        ect=4g/4g img=   790 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   790 KB req= 15 lazy↓loaded=  0
+[244/290] t3 expressen              3G→4G  4G: ok        ect=4g/4g img=   250 KB req= 18 lazy↓loaded=  9  3G: ok        ect=3g/3g img=   250 KB req= 18 lazy↓loaded=  9
+[245/290] t3 littlespicejar         3G→4G  4G: ok        ect=4g/4g img=   195 KB req= 15 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   194 KB req= 12 lazy↓loaded=  0
+[246/290] t3 fantabulosity          3G→4G  4G: ok        ect=4g/4g img=   208 KB req=  6 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   330 KB req= 11 lazy↓loaded=  0
+[247/290] t3 thinlicious            4G→3G  4G: ok        ect=4g/4g img= 2,970 KB req= 19 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 2,392 KB req= 24 lazy↓loaded=  1
+[248/290] t3 bonappetit             4G→3G  4G: ok        ect=4g/4g img= 1,703 KB req= 12 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,621 KB req= 10 lazy↓loaded=  0
+[249/290] t3 abril                  3G→4G  4G: ok        ect=4g/4g img=   163 KB req= 44 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   163 KB req= 44 lazy↓loaded=  0
+[250/290] t3 receptyprevas          4G→3G  4G: ok        ect=4g/4g img= 1,038 KB req= 35 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,038 KB req= 35 lazy↓loaded=  0
+[251/290] t3 hellofresh             4G→3G  4G: ok        ect=4g/4g img=   419 KB req=  5 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   470 KB req=  7 lazy↓loaded=  3
+[252/290] t3 erinscozykitchen       3G→4G  4G: ok        ect=4g/4g img=   335 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   337 KB req= 11 lazy↓loaded=  0
+[253/290] t3 latelierderoxane       3G→4G  4G: ok        ect=4g/4g img=   510 KB req= 11 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   510 KB req= 11 lazy↓loaded=  1
+[254/290] t3 number-2-pencil        4G→3G  4G: ok        ect=4g/4g img= 1,774 KB req= 26 lazy↓loaded=  1  3G: ok        ect=3g/3g img= 2,000 KB req= 22 lazy↓loaded=  2
+[255/290] t3 meljoulwan             3G→4G  4G: ok        ect=4g/4g img=   869 KB req= 28 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   870 KB req= 30 lazy↓loaded=  2
+[256/290] t3 30seconds              4G→3G  4G: ok        ect=4g/4g img=   189 KB req= 15 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   193 KB req= 31 lazy↓loaded=  0
+[257/290] t3 cookpad                4G→3G  4G: ok        ect=4g/4g img=    95 KB req= 11 lazy↓loaded=  8  3G: ok        ect=3g/3g img=   229 KB req= 22 lazy↓loaded= 19
+[258/290] t3 foodrepublic           4G→3G  4G: ok        ect=4g/4g img=   140 KB req= 11 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   141 KB req= 11 lazy↓loaded=  1
+[259/290] t3 fancifuleats           3G→4G  4G: ok        ect=4g/4g img=   104 KB req=  2 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   104 KB req=  2 lazy↓loaded=  0
+[260/290] t3 betterfoodguru         4G→3G  4G: ok        ect=4g/4g img=     9 KB req=  8 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    10 KB req= 20 lazy↓loaded=  0
+[261/290] t3 myvegetarianroots      3G→4G  4G: ok        ect=4g/4g img=   650 KB req= 13 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   651 KB req= 13 lazy↓loaded=  1
+[262/290] t3 wedishitup             4G→3G  4G: ok        ect=4g/4g img=   108 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   109 KB req= 10 lazy↓loaded=  0
+[263/290] t3 nutritionbynathalie    3G→4G  4G: ok        ect=4g/4g img= 1,007 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,005 KB req= 13 lazy↓loaded=  0
+[264/290] t3 womensweeklyfood       4G→3G  4G: ok        ect=4g/4g img=   377 KB req= 20 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   377 KB req= 20 lazy↓loaded=  0
+[265/290] t3 samsungfood            4G→3G  4G: ok        ect=4g/4g img=   267 KB req= 28 lazy↓loaded=  9  3G: ok        ect=3g/3g img=   267 KB req= 28 lazy↓loaded=  9
+[266/290] t3 panelinha              4G→3G  4G: ok        ect=4g/4g img=   251 KB req=  9 lazy↓loaded=  6  3G: ok        ect=3g/3g img=   251 KB req=  9 lazy↓loaded=  6
+[267/290] t3 peelwithzeal           3G→4G  4G: ok        ect=4g/4g img= 1,913 KB req= 26 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 1,913 KB req= 25 lazy↓loaded=  0
+[268/290] t3 festligare             3G→4G  4G: ok        ect=4g/4g img=   238 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   237 KB req=  9 lazy↓loaded=  0
+[269/290] t3 mealprepmanual         3G→4G  4G: ok        ect=4g/4g img=   804 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   805 KB req= 14 lazy↓loaded=  0
+[270/290] t3 indianhealthyrecipes   4G→3G  4G: ok        ect=4g/4g img=   262 KB req= 16 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   264 KB req= 38 lazy↓loaded=  0
+[271/290] t3 thermomix-santander    3G→4G  4G: ok        ect=4g/4g img=   383 KB req=  5 lazy↓loaded=  1  3G: ok        ect=3g/3g img=   382 KB req=  5 lazy↓loaded=  1
+--- resumed Wed Dec 16 23:30:46 CET 2026 after hang fix ---
+Preflight: both launch configs on a local calibration page …
+  4G: effectiveType='4g' (doc start '4g'), rtt=150 ms, downlink=1.45 Mbps -> lazy images loaded down to 1200 px below the fold (13 images)
+  3G: effectiveType='3g' (doc start '3g'), rtt=450 ms, downlink=0.4 Mbps -> lazy images loaded down to 2400 px below the fold (25 images)
+
+100 sites x 3 trials = 300 pairs; 281 already in raw_runs.csv, 19 to run (~11 min)
+
+[  1/19] t3 farmtojar              3G→4G  4G: ok        ect=4g/4g img=   111 KB req= 10 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   111 KB req=  9 lazy↓loaded=  0
+[  2/19] t3 receitasnestle         4G→3G  4G: ok        ect=4g/4g img=   482 KB req= 54 lazy↓loaded= 12  3G: ok        ect=3g/3g img=   506 KB req= 55 lazy↓loaded= 17
+[  3/19] t3 greatbritishchefs      3G→4G  4G: ok        ect=4g/4g img= 1,253 KB req= 19 lazy↓loaded=  1  3G: ok        ect=3g/3g img= 1,253 KB req= 19 lazy↓loaded=  2
+[  4/19] t3 natashaskitchen        4G→3G  4G: ok        ect=4g/4g img=   634 KB req= 13 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   726 KB req= 18 lazy↓loaded=  1
+[  5/19] t3 kuchnia-domowa         3G→4G  4G: ok        ect=4g/4g img=   281 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   213 KB req= 27 lazy↓loaded=  0
+[  6/19] t3 bongeats               4G→3G  4G: ok        ect=4g/4g img=   178 KB req= 27 lazy↓loaded=  6  3G: ok        ect=3g/3g img=   200 KB req= 37 lazy↓loaded= 10
+[  7/19] t3 billyparisi            4G→3G  4G: ok        ect=4g/4g img=    92 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    97 KB req= 18 lazy↓loaded=  0
+[  8/19] t3 kingarthurbaking       4G→3G  4G: ok        ect=4g/4g img= 1,923 KB req= 17 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 2,136 KB req= 23 lazy↓loaded=  5
+[  9/19] t3 flavorsbylinbie        3G→4G  4G: ok        ect=4g/4g img=   891 KB req= 27 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   891 KB req= 26 lazy↓loaded=  0
+[ 10/19] t3 donnahay               4G→3G  4G: ok        ect=4g/4g img=   507 KB req= 21 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   510 KB req= 21 lazy↓loaded=  0
+[ 11/19] t3 altonbrown             4G→3G  4G: ok        ect=4g/4g img=   124 KB req=  9 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   124 KB req=  9 lazy↓loaded=  0
+[ 12/19] t3 valdemarsro            4G→3G  4G: ok        ect=4g/4g img= 9,233 KB req= 69 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 9,393 KB req= 69 lazy↓loaded=  7
+[ 13/19] t3 plowingthroughlife     4G→3G  4G: ok        ect=4g/4g img=   145 KB req= 25 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   143 KB req= 20 lazy↓loaded=  0
+[ 14/19] t3 emmikochteinfach       4G→3G  4G: ok        ect=4g/4g img= 3,164 KB req= 93 lazy↓loaded=  0  3G: ok        ect=3g/3g img= 3,164 KB req= 93 lazy↓loaded=  0
+[ 15/19] t3 joyfullymad            3G→4G  4G: ok        ect=4g/4g img=   616 KB req= 15 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   614 KB req= 12 lazy↓loaded=  0
+[ 16/19] t3 cuisineaz              3G→4G  4G: ok        ect=4g/4g img=    69 KB req= 13 lazy↓loaded=  7  3G: ok        ect=3g/3g img=    69 KB req= 13 lazy↓loaded=  7
+[ 17/19] t3 veroniquecloutier      4G→3G  4G: ok        ect=4g/4g img= 3,343 KB req= 32 lazy↓loaded=  1  3G: ok        ect=3g/3g img= 3,343 KB req= 32 lazy↓loaded=  1
+[ 18/19] t3 thekitchenmagpie       3G→4G  4G: ok        ect=4g/4g img=    83 KB req= 12 lazy↓loaded=  0  3G: ok        ect=3g/3g img=    87 KB req= 18 lazy↓loaded=  0
+[ 19/19] t3 franzoesischkochen     3G→4G  4G: ok        ect=4g/4g img=   329 KB req=  7 lazy↓loaded=  0  3G: ok        ect=3g/3g img=   528 KB req=  9 lazy↓loaded=  2
+
+Verification + sample byte counts (this session):
+  site                    trial  cond doc-start   DCL   end   rtt   image KB img req lazy↓ loaded/total max dist px
+  farmtojar                   3  3G          3g    3g    3g   500        111       9                0/0            
+  farmtojar                   3  4G          4g    4g    4g   200        111      10                0/0            
+  receitasnestle              3  4G          4g    4g    4g   200        482      54              12/23        7556
+  receitasnestle              3  3G          3g    3g    3g   450        506      55              17/23        7556
+  greatbritishchefs           3  3G          3g    3g    3g   500      1,253      19                2/2        2191
+  greatbritishchefs           3  4G          4g    4g    4g   200      1,253      19                1/2         275
+  natashaskitchen             3  4G          4g    4g    4g   200        634      13               0/32            
+  natashaskitchen             3  3G          3g    3g    3g   500        726      18               1/32        3381
+  kuchnia-domowa              3  3G          3g    3g    3g   500        213      27                0/0            
+  kuchnia-domowa              3  4G          4g    4g    4g   200        281      27                0/0            
+  bongeats                    3  4G          4g    4g    4g   200        178      27               6/49        1349
+  bongeats                    3  3G          3g    3g    3g   450        200      37              10/49        2110
+  billyparisi                 3  4G          4g    4g    4g   200         92       9                0/0            
+  billyparisi                 3  3G          3g    3g    3g   450         97      18                0/0            
+  kingarthurbaking            3  4G          4g    4g    4g   150      1,923      17               0/21            
+  kingarthurbaking            3  3G          3g    3g    3g   450      2,136      23               5/21        3308
+  flavorsbylinbie             3  3G          3g    3g    3g   450        891      26                0/7            
+  flavorsbylinbie             3  4G          4g    4g    4g   200        891      27                0/7            
+  donnahay                    3  4G          4g    4g    4g   150        507      21                0/0            
+  donnahay                    3  3G          3g    3g    3g   500        510      21                0/0            
+  altonbrown                  3  4G          4g    4g    4g   200        124       9                0/3            
+  altonbrown                  3  3G          3g    3g    3g   500        124       9                0/3            
+  valdemarsro                 3  4G          4g    4g    4g   200      9,233      69               0/19            
+  valdemarsro                 3  3G          3g    3g    3g   450      9,393      69               7/19        2778
+  plowingthroughlife          3  4G          4g    4g    4g   150        145      25                0/0            
+  plowingthroughlife          3  3G          3g    3g    3g   400        143      20                0/0            
+  emmikochteinfach            3  4G          4g    4g    4g   200      3,164      93                0/0            
+  emmikochteinfach            3  3G          3g    3g    3g   500      3,164      93                0/0            
+  joyfullymad                 3  3G          3g    3g    3g   450        614      12                0/0            
+  joyfullymad                 3  4G          4g    4g    4g   150        616      15                0/0            
+  cuisineaz                   3  3G          3g    3g    3g   450         69      13               7/25        1150
+  cuisineaz                   3  4G          4g    4g    4g   150         69      13               7/25        1150
+  veroniquecloutier           3  4G          4g    4g    4g   200      3,343      32               1/15         489
+  veroniquecloutier           3  3G          3g    3g    3g   450      3,343      32               1/15         489
+  thekitchenmagpie            3  3G          3g    3g    3g   450         87      18                0/0            
+  thekitchenmagpie            3  4G          4g    4g    4g   150         83      12                0/0            
+  franzoesischkochen          3  3G          3g    3g    3g   400        528       9               2/38        2544
+  franzoesischkochen          3  4G          4g    4g    4g   200        329       7               0/38            
+
+  38/38 runs ok; every verified effectiveType matched its flag.
+02 exit=0
+valid domains: 100  (runs ok 600/600)
+more image bytes on 3G: 26.0%  |  on 4G: 14.0%  |  within ±1 KB: 60.0%
+consistently more on 3G (every 3G run > every 4G run): 21.0%
+more image requests on 3G: 33.0%
+median delta (3G-4G): 7.0 B, 95% CI [-8.0, 226.0]  |  when higher: 23178.0 B
+lazy below fold loaded (median per site): 4G 0.0  3G 0.0
+Wilcoxon signed-rank p (two-sided): 0.108373
+-> ./results/summary_by_domain.csv
+-> ./results/stats.json
+-> ./results/unlockd_research_01_chrome_3g_vs_4g.png
+03 exit=0
