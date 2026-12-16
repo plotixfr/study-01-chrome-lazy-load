@@ -19,7 +19,8 @@ RAW_CSV = RESULTS / "raw_runs.csv"
 RUN_META_JSON = RESULTS / "run_meta.json"
 SUMMARY_CSV = RESULTS / "summary_by_domain.csv"
 STATS_JSON = RESULTS / "stats.json"
-CHART_PNG = RESULTS / "unlockd_research_01_chrome_3g_vs_4g.png"
+CHART_PNG = RESULTS / "unlockd_research_01_scatter.png"          # 03: diagnostic scatter (matplotlib)
+CARD_PNG = RESULTS / "unlockd_research_01_chrome_3g_vs_4g.png"   # 04: publication card (HTML/CSS)
 
 # Device: a 390 x 844 CSS-px phone screen, DPR 2, mobile + touch emulation.
 VIEWPORT = {"width": 390, "height": 844}

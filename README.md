@@ -1,6 +1,6 @@
 # Unlockd Research · Study 01: does "3G" make Chromium download more images before you scroll?
 
-![Chart: median image KB on 4G vs 3G per site](results/unlockd_research_01_chrome_3g_vs_4g.png)
+![Study 01 card: lazy-load depth, below-fold lazy images and the top verified 3G increases](results/unlockd_research_01_chrome_3g_vs_4g.png)
 
 **Question.** If Chromium believes the user is on a slower connection (effective connection type
 3G instead of 4G), does it speculatively download *more* image bytes before the user scrolls?
@@ -57,7 +57,9 @@ handful of very long pages where scripts load lazy images regardless of distance
 | 9 | kingarthurbaking.com | 2,063 | 2,136 | +73 KB (+4%) | 0 → 5 | no |
 | 10 | kuchnia-domowa.pl | 213 | 281 | +68 KB (+32%) | 0 → 0 | no |
 
-All 100 sites are in [`results/summary_by_domain.csv`](results/summary_by_domain.csv). On
+All 100 sites are in [`results/summary_by_domain.csv`](results/summary_by_domain.csv), and every site is plotted
+in the diagnostic scatter [`results/unlockd_research_01_scatter.png`](results/unlockd_research_01_scatter.png)
+(median 4G vs 3G image KB per site, log scale). On
 kuchnia-domowa.pl the extra bytes do not come from `loading="lazy"` images, so another behaviour keyed
 off the connection type (for example the page's own JavaScript) is the likely cause.
 
@@ -126,6 +128,11 @@ Each session's calibration and full Chromium command line are in `results/run_me
   with the same settings. The main session stopped once, when a page blocked its own main thread and a
   `page.evaluate` call waited without end. A 20 s cap per evaluate was added and the run resumed from
   the next pair (see `results/full_run.log`). All 600 runs finished with status `ok`.
+- **Hardening after the run.** The published runs used Playwright's default launch, which passes
+  `--no-sandbox`. The code now launches Chromium with its sandbox on (`chromium_sandbox=True`); a check
+  confirmed that the flag still yields `effectiveType` `4g` and `3g`. `01_collect_urls.py` now refuses
+  non-public addresses on every redirect hop and pins the fixture commit by default, and page titles are
+  escaped against spreadsheet formula injection in `raw_runs.csv`.
 
 ## Reproduce
 
@@ -139,6 +146,7 @@ python3 -m playwright install chromium        # Chromium 148.0.7778.96 for Playw
 
 # Recompute the statistics and the chart from the published data (no browser needed):
 python3 03_analyze_and_plot.py
+python3 04_render_card.py                     # publication card, 2800 × 2400 px
 
 # Optional: rebuild the sample from the live web (it will differ as sites change).
 # Skip this to reuse the frozen sample in data/urls.json.
@@ -148,7 +156,8 @@ python3 01_collect_urls.py
 mv results/raw_runs.csv results/raw_runs.published.csv
 python3 02_run_experiment.py --limit 5 --trials 2   # smoke test, ~7 min
 python3 02_run_experiment.py                        # full run: 100 sites × 3 pairs, ~3 h, resumable
-python3 03_analyze_and_plot.py                      # results/stats.json, summary CSV and chart
+python3 03_analyze_and_plot.py                      # results/stats.json, summary CSV, diagnostic scatter
+python3 04_render_card.py                           # publication card (HTML/CSS rendered by Chromium)
 ```
 
 `playwright==1.60.0` is pinned on purpose: it ships Chromium 148.0.7778.96, and newer Playwright
@@ -162,7 +171,8 @@ stopped.
 |---|---|
 | `01_collect_urls.py` | builds the sample from the fixtures (sparse git checkout, validation) |
 | `02_run_experiment.py` | calibration and the paired 4G/3G runs |
-| `03_analyze_and_plot.py` | per-site medians, statistics, chart |
+| `03_analyze_and_plot.py` | per-site medians, statistics, diagnostic scatter |
+| `04_render_card.py` | the publication card: reads `stats.json` and `summary_by_domain.csv`, renders HTML/CSS with Chromium at 2× and checks the layout for clipping and overlap |
 | `common.py` | shared paths and settings (viewport, window, flags) |
 | `data/fixture_candidates.csv` | every fixture JSON and the URL found in it |
 | `data/urls.json` | the frozen sample: commit, seed, rules, 100 URLs |
@@ -172,8 +182,9 @@ stopped.
 | `results/full_run.log` | console output of the full run, including the resume |
 | `results/summary_by_domain.csv` | per-site medians and differences |
 | `results/stats.json` | headline numbers and detail |
-| `results/unlockd_research_01_chrome_3g_vs_4g.png` | the chart, 1600 × 1200 px |
-| `assets/fonts/` | Inter by Rasmus Andersson, used for the chart. SIL Open Font License 1.1, see `assets/fonts/OFL.txt` |
+| `results/unlockd_research_01_chrome_3g_vs_4g.png` | the publication card, 2800 × 2400 px |
+| `results/unlockd_research_01_scatter.png` | diagnostic scatter of all 100 sites, 1600 × 1200 px |
+| `assets/fonts/` | Inter (The Inter Project Authors) and JetBrains Mono (The JetBrains Mono Project Authors), both SIL Open Font License 1.1: `OFL-Inter.txt`, `OFL-JetBrainsMono.txt` |
 
 ---
 

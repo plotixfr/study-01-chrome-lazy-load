@@ -27,14 +27,16 @@ import concurrent.futures as cf
 import csv
 import json
 import random
+import ipaddress
 import re
+import socket
 import subprocess
 import sys
 import tempfile
 import time
 from collections import OrderedDict
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 import requests
 import tldextract
@@ -108,6 +110,22 @@ def read_fixture(root: Path, path: str) -> dict:
     return row
 
 
+PINNED_REF = "b710f283c374cb60768b6e680145c300f54f724b"   # reviewed fixture commit used for the published sample
+MAX_REDIRECTS = 10
+
+
+def assert_public_url(url: str) -> None:
+    """Refuse anything but http(s) to hosts whose every address is public (no loopback/private/link-local)."""
+    parts = urlsplit(url)
+    if parts.scheme not in ("http", "https") or not parts.hostname:
+        raise ValueError(f"refused non-http(s) URL: {url[:80]}")
+    infos = socket.getaddrinfo(parts.hostname, parts.port or (443 if parts.scheme == "https" else 80))
+    for info in infos:
+        ip = ipaddress.ip_address(info[4][0].split("%")[0])
+        if not ip.is_global:
+            raise ValueError(f"refused non-public address {ip} for {parts.hostname}")
+
+
 def check_url(url: str, user_agent: str) -> dict:
     """One GET with a hard 10 s wall-clock budget. Never raises."""
     t0 = time.monotonic()
@@ -118,7 +136,21 @@ def check_url(url: str, user_agent: str) -> dict:
         "Accept-Language": "en-US,en;q=0.9",
     }
     try:
-        with requests.get(url, headers=headers, timeout=GET_BUDGET_S, allow_redirects=True, stream=True) as r:
+        # Follow redirects by hand so every hop is checked before it is requested (SSRF guard).
+        current = url
+        for _ in range(MAX_REDIRECTS + 1):
+            assert_public_url(current)
+            r = requests.get(current, headers=headers, timeout=GET_BUDGET_S, allow_redirects=False, stream=True)
+            if r.is_redirect and r.headers.get("Location"):
+                current = urljoin(current, r.headers["Location"])
+                r.close()
+                if time.monotonic() - t0 > GET_BUDGET_S:
+                    raise TimeoutError(f"GET exceeded {GET_BUDGET_S:.0f} s")
+                continue
+            break
+        else:
+            raise ValueError(f"more than {MAX_REDIRECTS} redirects")
+        with r:
             rec["http_status"] = r.status_code
             rec["final_url"] = r.url
             rec["content_type"] = r.headers.get("Content-Type", "")
@@ -173,7 +205,8 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--target", type=int, default=100, help="number of sites to accept (default 100)")
     ap.add_argument("--seed", type=int, default=2026, help="shuffle seed for the site order (default 2026)")
-    ap.add_argument("--ref", default="main", help="recipe-scrapers git ref to pin (default: main, resolved to a SHA)")
+    ap.add_argument("--ref", default=PINNED_REF,
+                    help=f"recipe-scrapers git ref (default: the reviewed commit {PINNED_REF[:12]} used in Study 01)")
     ap.add_argument("--workers", type=int, default=16, help="parallel GETs per batch (default 16)")
     args = ap.parse_args()
 

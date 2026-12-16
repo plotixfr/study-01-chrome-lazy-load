@@ -213,10 +213,25 @@ class NetTally:
 # --------------------------------------------------------------------------- browser helpers
 
 
+UNTRUSTED_TEXT_FIELDS = ("page_title", "error", "final_url")
+
+
+def csv_safe(row: dict) -> dict:
+    """Neutralise spreadsheet formula injection in text that comes from web pages."""
+    out = dict(row)
+    for k in UNTRUSTED_TEXT_FIELDS:
+        v = out.get(k)
+        if isinstance(v, str) and v[:1] in ("=", "+", "-", "@", "\t", "\r"):
+            out[k] = "'" + v
+    return out
+
+
 async def launch(p, cond: str):
     # channel="chromium" = the full Chromium build in new-headless mode. Playwright's default
     # headless shell ignores --force-effective-connection-type (verified: it reports 4g on 3G).
-    return await p.chromium.launch(channel="chromium", headless=True, args=[CONDITIONS[cond]["flag"]])
+    # chromium_sandbox=True: these are untrusted live pages with ads; Playwright passes --no-sandbox by default.
+    return await p.chromium.launch(channel="chromium", headless=True, chromium_sandbox=True,
+                                   args=[CONDITIONS[cond]["flag"]])
 
 
 async def new_context(browser, user_agent: str):
@@ -469,7 +484,7 @@ def append_rows(path: Path, rows: list[dict]) -> None:
         w = csv.DictWriter(fh, fieldnames=FIELDS)
         if new:
             w.writeheader()
-        w.writerows(rows)
+        w.writerows([csv_safe(r) for r in rows])
         fh.flush()
 
 
