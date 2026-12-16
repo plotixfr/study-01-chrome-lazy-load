@@ -146,7 +146,7 @@ python3 -m playwright install chromium        # Chromium 148.0.7778.96 for Playw
 
 # Recompute the statistics and the chart from the published data (no browser needed):
 python3 03_analyze_and_plot.py
-python3 04_render_card.py                     # publication card, 2800 × 2400 px
+python3 04_render_card.py                     # publication card, 2400 × 3000 px
 
 # Optional: rebuild the sample from the live web (it will differ as sites change).
 # Skip this to reuse the frozen sample in data/urls.json.
@@ -172,7 +172,7 @@ stopped.
 | `01_collect_urls.py` | builds the sample from the fixtures (sparse git checkout, validation) |
 | `02_run_experiment.py` | calibration and the paired 4G/3G runs |
 | `03_analyze_and_plot.py` | per-site medians, statistics, diagnostic scatter |
-| `04_render_card.py` | the publication card: reads `stats.json` and `summary_by_domain.csv`, renders HTML/CSS with Chromium at 2× and checks the layout for clipping and overlap |
+| `04_render_card.py` | the publication card in the Unlockd Research style: reads `stats.json`, `summary_by_domain.csv` and `run_meta.json`, renders HTML/CSS with Chromium at 2× and checks the layout for clipping and overlap |
 | `common.py` | shared paths and settings (viewport, window, flags) |
 | `data/fixture_candidates.csv` | every fixture JSON and the URL found in it |
 | `data/urls.json` | the frozen sample: commit, seed, rules, 100 URLs |
@@ -182,9 +182,10 @@ stopped.
 | `results/full_run.log` | console output of the full run, including the resume |
 | `results/summary_by_domain.csv` | per-site medians and differences |
 | `results/stats.json` | headline numbers and detail |
-| `results/unlockd_research_01_chrome_3g_vs_4g.png` | the publication card, 2800 × 2400 px |
+| `results/unlockd_research_01_chrome_3g_vs_4g.png` | the publication card, 2400 × 3000 px (4:5) |
 | `results/unlockd_research_01_scatter.png` | diagnostic scatter of all 100 sites, 1600 × 1200 px |
-| `assets/fonts/` | Inter (The Inter Project Authors) and JetBrains Mono (The JetBrains Mono Project Authors), both SIL Open Font License 1.1: `OFL-Inter.txt`, `OFL-JetBrainsMono.txt` |
+| `assets/fonts/` | Inter (The Inter Project Authors) and Space Grotesk (The Space Grotesk Project Authors), both SIL Open Font License 1.1: `OFL-Inter.txt`, `OFL-SpaceGrotesk.txt` |
+| `assets/unlockd-logo.png` | Unlockd logo for the card footer (brand asset) |
 
 ---
 
