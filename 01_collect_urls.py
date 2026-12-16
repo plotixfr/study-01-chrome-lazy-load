@@ -110,6 +110,24 @@ def read_fixture(root: Path, path: str) -> dict:
     return row
 
 
+import urllib3.util.connection as _u3conn  # noqa: E402
+
+_create_connection = _u3conn.create_connection
+
+
+def _public_only_connection(*args, **kwargs):
+    """Check the address the socket actually connected to (closes the DNS-rebinding gap between the
+    pre-request check and urllib3's own lookup)."""
+    sock = _create_connection(*args, **kwargs)
+    peer = ipaddress.ip_address(sock.getpeername()[0].split("%")[0])
+    if not peer.is_global:
+        sock.close()
+        raise ConnectionRefusedError(f"refused non-public peer address {peer}")
+    return sock
+
+
+_u3conn.create_connection = _public_only_connection   # urllib3 2.x resolves it at call time
+
 PINNED_REF = "b710f283c374cb60768b6e680145c300f54f724b"   # reviewed fixture commit used for the published sample
 MAX_REDIRECTS = 10
 
